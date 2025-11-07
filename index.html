@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>KeshavSoft - Home</title>
+    <!-- Bootstrap CSS CDN -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      xintegrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH"
+      crossorigin="anonymous"
+    />
+    <!-- Bootstrap Icons CDN -->
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css"
+    />
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body class="d-flex flex-column min-vh-100 bg-light">
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top">
+      <div class="container">
+        <a class="navbar-brand fw-bold" href="index.html">
+          <i class="bi bi-buildings-fill"></i> KeshavSoft
+        </a>
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarNav"
+          aria-controls="navbarNav"
+          aria-expanded="false"
+          aria-label="Toggle navigation"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+          <ul class="navbar-nav ms-auto">
+            <li class="nav-item">
+              <a class="nav-link active" aria-current="page" href="index.html"
+                >Home</a
+              >
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="about.html">About & Services</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="contact.html">Contact</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Hero Section (Carousel) -->
+    <header>
+      <div
+        id="heroCarousel"
+        class="carousel slide carousel-fade"
+        data-bs-ride="carousel"
+      >
+        <div class="carousel-indicators">
+          <button
+            type="button"
+            data-bs-target="#heroCarousel"
+            data-bs-slide-to="0"
+            class="active"
+            aria-current="true"
+            aria-label="Slide 1"
+          ></button>
+          <button
+            type="button"
+            data-bs-target="#heroCarousel"
+            data-bs-slide-to="1"
+            aria-label="Slide 2"
+          ></button>
+          <button
+            type="button"
+            data-bs-target="#heroCarousel"
+            data-bs-slide-to="2"
+            aria-label="Slide 3"
+          ></button>
+        </div>
+        <div class="carousel-inner">
+          <!-- Slide 1 -->
+          <div
+            class="carousel-item active hero-slide"
+            style="
+              background-image: url('https://placehold.co/1920x800/343a40/343a40');
+            "
+          >
+            <div class="container h-100">
+              <div
+                class="d-flex flex-column justify-content-center align-items-center text-center h-100 text-white hero-caption"
+              >
+                <h1 class="display-3 fw-bold">Innovative Tech Solutions</h1>
+                <p class="lead">
+                  Driving business forward with cutting-edge technology and
+                  creative strategies.
+                </p>
+                <a
+                  href="about.html"
+                  class="btn btn-theme-primary btn-lg mt-4"
+                  style="max-width: 200px"
+                  >Learn More</a
+                >
+              </div>
+            </div>
+          </div>
+          <!-- Slide 2 -->
+          <div
+            class="carousel-item hero-slide"
+            style="
+              background-image: url('https://placehold.co/1920x800/495057/495057');
+            "
+          >
+            <div class="container h-100">
+              <div
+                class="d-flex flex-column justify-content-center align-items-center text-center h-100 text-white hero-caption"
+              >
+                <h1 class="display-3 fw-bold">Data-Driven Insights</h1>
+                <p class="lead">
+                  Unlock the power of your data with our advanced analytics
+                  services.
+                </p>
+                <a
+                  href="about.html#services"
+                  class="btn btn-light btn-lg mt-4"
+                  style="max-width: 200px"
+                  >Our Services</a
+                >
+              </div>
+            </div>
+          </div>
+          <!-- Slide 3 -->
+          <div
+            class="carousel-item hero-slide"
+            style="
+              background-image: url('https://placehold.co/1920x800/6c757d/6c757d');
+            "
+          >
+            <div class="container h-100">
+              <div
+                class="d-flex flex-column justify-content-center align-items-center text-center h-100 text-white hero-caption"
+              >
+                <h1 class="display-3 fw-bold">Client-Centric Approach</h1>
+                <p class="lead">
+                  We partner with you to achieve your goals, every step of the
+                  way.
+                </p>
+                <a
+                  href="contact.html"
+                  class="btn btn-theme-primary btn-lg mt-4"
+                  style="max-width: 200px"
+                  >Contact Us</a
+                >
+              </div>
+            </div>
+          </div>
+        </div>
+        <button
+          class="carousel-control-prev"
+          type="button"
+          data-bs-target="#heroCarousel"
+          data-bs-slide="prev"
+        >
+          <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+          <span class="visually-hidden">Previous</span>
+        </button>
+        <button
+          class="carousel-control-next"
+          type="button"
+          data-bs-target="#heroCarousel"
+          data-bs-slide="next"
+        >
+          <span class="carousel-control-next-icon" aria-hidden="true"></span>
+          <span class="visually-hidden">Next</span>
+        </button>
+      </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="flex-grow-1">
+      <!-- Features/Services Section (Cards) -->
+      <section class="py-5 section-padding">
+        <div class="container">
+          <div class="text-center mb-5">
+            <h2 class="fw-bold">Our Core Services</h2>
+            <p class="lead text-muted">
+              We offer a wide range of solutions to meet your business needs.
+            </p>
+          </div>
+          <div class="row g-4">
+            <!-- Card 1 -->
+            <div class="col-lg-4 col-md-6">
+              <div class="card h-100 shadow-sm custom-card border-0">
+                <div class="card-body text-center p-4">
+                  <i
+                    class="bi bi-bar-chart-line-fill display-3 text-theme-primary mb-3"
+                  ></i>
+                  <h5 class="card-title fw-bold">Data Analytics</h5>
+                  <p class="card-text">
+                    Leverage big data to make smarter, faster decisions. We turn
+                    raw data into actionable insights.
+                  </p>
+                  <a
+                    href="about.html#services"
+                    class="btn btn-outline-theme-primary mt-3"
+                    >Learn More</a
+                  >
+                </div>
+              </div>
+            </div>
+            <!-- Card 2 -->
+            <div class="col-lg-4 col-md-6">
+              <div class="card h-100 shadow-sm custom-card border-0">
+                <div class="card-body text-center p-4">
+                  <i
+                    class="bi bi-cloud-arrow-up-fill display-3 text-theme-primary mb-3"
+                  ></i>
+                  <h5 class="card-title fw-bold">Cloud Solutions</h5>
+                  <p class="card-text">
+                    Scalable, secure, and reliable cloud infrastructure to power
+                    your applications and services.
+                  </p>
+                  <a
+                    href="about.html#services"
+                    class="btn btn-outline-theme-primary mt-3"
+                    >Learn More</a
+                  >
+                </div>
+              </div>
+            </div>
+            <!-- Card 3 -->
+            <div class="col-lg-4 col-md-6">
+              <div class="card h-100 shadow-sm custom-card border-0">
+                <div class="card-body text-center p-4">
+                  <i
+                    class="bi bi-shield-lock-fill display-3 text-theme-primary mb-3"
+                  ></i>
+                  <h5 class="card-title fw-bold">Cyber Security</h5>
+                  <p class="card-text">
+                    Protect your digital assets with our comprehensive security
+                    audits and threat mitigation.
+                  </p>
+                  <a
+                    href="about.html#services"
+                    class="btn btn-outline-theme-primary mt-3"
+                    >Learn More</a
+                  >
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-dark text-white text-center py-4 mt-auto">
+      <div class="container">
+        <p class="mb-0">&copy; 2025 KeshavSoft. All Rights Reserved.</p>
+        <p class="mb-0 small mt-1">
+          Designed & Developed by
+          <a
+            href="https://msivaram.netlify.app/"
+            target="_blank"
+            class="text-white text-decoration-none fw-bold"
+            >Sivaram</a
+          >
+        </p>
+        <p class="mb-0 mt-2">
+          <a href="#" class="text-white text-decoration-none">Privacy Policy</a>
+          |
+          <a href="#" class="text-white text-decoration-none">Terms of Use</a>
+        </p>
+      </div>
+    </footer>
+
+    <!-- Bootstrap JS Bundle CDN -->
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
+      xintegrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz"
+      crossorigin="anonymous"
+    ></script>
+  </body>
+</html>

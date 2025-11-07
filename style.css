@@ -1,0 +1,125 @@
+:root {
+  --theme-primary: #4f46e5; /* Indigo */
+  --theme-primary-dark: #4338ca;
+  --theme-primary-light: #edebff;
+}
+
+/* New Theme Colors */
+.text-theme-primary {
+  color: var(--theme-primary);
+}
+
+.bg-theme-primary {
+  background-color: var(--theme-primary);
+}
+
+.btn-theme-primary {
+  background-color: var(--theme-primary);
+  border-color: var(--theme-primary);
+  color: #ffffff;
+}
+.btn-theme-primary:hover {
+  background-color: var(--theme-primary-dark);
+  border-color: var(--theme-primary-dark);
+  color: #ffffff;
+}
+.btn-outline-theme-primary {
+  color: var(--theme-primary);
+  border-color: var(--theme-primary);
+}
+.btn-outline-theme-primary:hover {
+  background-color: var(--theme-primary);
+  color: #ffffff;
+}
+
+/* Accordion Override */
+.accordion-button:not(.collapsed) {
+  background-color: var(--theme-primary-light);
+  color: var(--theme-primary);
+  box-shadow: inset 0 -1px 0 rgba(0, 0, 0, 0.125);
+}
+.accordion-button:focus {
+  box-shadow: 0 0 0 0.25rem rgba(79, 70, 229, 0.25);
+}
+
+/* Make the carousel full-height */
+.hero-slide {
+  height: 85vh; /* vh = viewport height */
+  min-height: 500px;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+/* Add a dark overlay to the carousel images for better text readability */
+.hero-slide::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.4);
+}
+
+/* Position caption */
+.hero-caption {
+  position: relative; /* To make it appear above the overlay */
+  z-index: 1;
+}
+
+/* Custom card hover effect */
+.custom-card {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.custom-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 0.5rem 1rem rgba(0, 0, 0, 0.15) !important;
+}
+
+/* Consistent section padding */
+.section-padding {
+  padding-top: 5rem;
+  padding-bottom: 5rem;
+}
+
+/* Page Header simple styling */
+.page-header {
+  background-size: cover;
+  background-position: center;
+  position: relative;
+}
+
+.page-header::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.2);
+}
+
+.page-header .container {
+  position: relative;
+  z-index: 1;
+}
+
+/* Map placeholder */
+.map-placeholder {
+  width: 100%;
+  height: 300px;
+  background-color: #e9ecef;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #6c757d;
+  font-weight: bold;
+}
+
+.map-placeholder img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}

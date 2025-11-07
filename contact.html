@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>KeshavSoft - Contact</title>
+    <!-- Bootstrap CSS CDN -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      xintegrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH"
+      crossorigin="anonymous"
+    />
+    <!-- Bootstrap Icons CDN -->
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css"
+    />
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body class="d-flex flex-column min-vh-100 bg-light">
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top">
+      <div class="container">
+        <a class="navbar-brand fw-bold" href="index.html">
+          <i class="bi bi-buildings-fill"></i> KeshavSoft
+        </a>
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarNav"
+          aria-controls="navbarNav"
+          aria-expanded="false"
+          aria-label="Toggle navigation"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+          <ul class="navbar-nav ms-auto">
+            <li class="nav-item">
+              <a class="nav-link" href="index.html">Home</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="about.html">About & Services</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link active" aria-current="page" href="contact.html"
+                >Contact</a
+              >
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Page Header -->
+    <header class="page-header bg-theme-primary text-white text-center py-5">
+      <div class="container">
+        <h1 class="display-4 fw-bold">Get In Touch</h1>
+        <p class="lead">
+          We'd love to hear from you. Reach out with any questions or to start a
+          project.
+        </p>
+      </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="flex-grow-1">
+      <!-- Contact Form and Address Section -->
+      <section class="py-5 section-padding">
+        <div class="container">
+          <div class="row g-5">
+            <!-- Contact Form -->
+            <div class="col-lg-7">
+              <h2 class="fw-bold mb-4">Send Us a Message</h2>
+              <form class="shadow-sm p-4 rounded border bg-light">
+                <!-- Name Input -->
+                <div class="mb-3">
+                  <label for="contactName" class="form-label">Full Name</label>
+                  <input
+                    type="text"
+                    class="form-control"
+                    id="contactName"
+                    placeholder="John Doe"
+                    required
+                  />
+                </div>
+                <!-- Email Input -->
+                <div class="mb-3">
+                  <label for="contactEmail" class="form-label"
+                    >Email Address</label
+                  >
+                  <input
+                    type="email"
+                    class="form-control"
+                    id="contactEmail"
+                    placeholder="name@example.com"
+                    required
+                  />
+                </div>
+                <!-- Subject Input -->
+                <div class="mb-3">
+                  <label for="contactSubject" class="form-label">Subject</label>
+                  <input
+                    type="text"
+                    class="form-control"
+                    id="contactSubject"
+                    placeholder="Project Inquiry"
+                    required
+                  />
+                </div>
+                <!-- Message Textarea -->
+                <div class="mb-3">
+                  <label for="contactMessage" class="form-label">Message</label>
+                  <textarea
+                    class="form-control"
+                    id="contactMessage"
+                    rows="5"
+                    placeholder="How can we help you?"
+                    required
+                  ></textarea>
+                </div>
+                <!-- Submit Button -->
+                <button
+                  type="submit"
+                  class="btn btn-theme-primary w-100 btn-lg"
+                >
+                  Send Message
+                </button>
+              </form>
+            </div>
+
+            <!-- Address and Map -->
+            <div class="col-lg-5">
+              <h2 class="fw-bold mb-4">Our Location</h2>
+              <div class="shadow-sm p-4 rounded border bg-light h-100">
+                <!-- Map Placeholder -->
+                <div class="map-placeholder rounded mb-4">
+                  <img
+                    src="https://placehold.co/600x400/6c757d/e9ecef?text=Map+Placeholder"
+                    class="img-fluid rounded"
+                    alt="Map placeholder"
+                  />
+                </div>
+
+                <!-- Contact Details -->
+                <h5 class="fw-bold">KeshavSoft HQ</h5>
+                <ul class="list-unstyled">
+                  <li class="mb-2">
+                    <i class="bi bi-geo-alt-fill text-theme-primary me-2"></i>
+                    123 Tech Avenue, Suite 100<br />
+                    Silicon Valley, CA 94000
+                  </li>
+                  <li class="mb-2">
+                    <i class="bi bi-telephone-fill text-theme-primary me-2"></i>
+                    (123) 456-7890
+                  </li>
+                  <li class="mb-2">
+                    <i class="bi bi-envelope-fill text-theme-primary me-2"></i>
+                    contact@keshavsoft.com
+                  </li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-dark text-white text-center py-4 mt-auto">
+      <div class="container">
+        <p class="mb-0">&copy; 2025 KeshavSoft. All Rights Reserved.</p>
+        <p class="mb-0 small mt-1">
+          Designed & Developed by
+          <a
+            href="https://msivaram.netlify.app/"
+            target="_blank"
+            class="text-white text-decoration-none fw-bold"
+            >Sivaram</a
+          >
+        </p>
+        <p class="mb-0 mt-2">
+          <a href="#" class="text-white text-decoration-none">Privacy Policy</a>
+          |
+          <a href="#" class="text-white text-decoration-none">Terms of Use</a>
+        </p>
+      </div>
+    </footer>
+
+    <!-- Bootstrap JS Bundle CDN -->
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
+      xintegrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz"
+      crossorigin="anonymous"
+    ></script>
+  </body>
+</html>
